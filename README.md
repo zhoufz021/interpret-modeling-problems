@@ -68,6 +68,10 @@ $interpret-modeling-problems 解读指定赛题及附件。
 
 如果没有立即显示，请重新启动 Codex。
 
+### 发布形态
+
+本仓库当前提供的是 **standalone Codex skill**，可通过 `skill-installer` 或手动复制到 skills 目录后使用。它不是插件包，因此当前不需要 `.codex-plugin/plugin.json`。如果未来需要接入公共插件目录，再单独增加 plugin 包装层。
+
 ## 依赖与脚本
 
 - Codex skill 运行时：需要支持标准 skill 目录结构的 Codex 环境。
