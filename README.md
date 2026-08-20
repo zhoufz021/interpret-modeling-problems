@@ -43,6 +43,31 @@ $interpret-modeling-problems 解读 2024 年数学建模竞赛 A 题及其全部
 
 首次独立解读只使用原题和附件。只有用户明确要求比较时，才读取优秀论文或旧解读。
 
+## 安装
+
+### 使用 skill-installer
+
+在 Codex 中输入：
+
+$skill-installer 请从以下 GitHub 仓库安装 interpret-modeling-problems：
+https://github.com/zhoufz021/interpret-modeling-problems
+
+### 手动安装
+
+将仓库下载并解压到：
+
+Windows:
+%USERPROFILE%\.agents\skills\interpret-modeling-problems
+
+macOS/Linux:
+$HOME/.agents/skills/interpret-modeling-problems
+
+安装后调用：
+
+$interpret-modeling-problems 解读指定赛题及附件。
+
+如果没有立即显示，请重新启动 Codex。
+
 ## 依赖与脚本
 
 - Codex skill 运行时：需要支持标准 skill 目录结构的 Codex 环境。
