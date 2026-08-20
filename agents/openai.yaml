@@ -1,0 +1,6 @@
+interface:
+  display_name: "数学建模赛题解读"
+  short_description: "从原始题面与附件提炼任务、约束、模型验证和论文交付接口"
+  default_prompt: "使用 $interpret-modeling-problems 解读指定赛题及附件，并生成可回查证据的完整报告。"
+policy:
+  allow_implicit_invocation: true
